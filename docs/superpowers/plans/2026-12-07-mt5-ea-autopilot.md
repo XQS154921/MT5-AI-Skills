@@ -85,5 +85,5 @@
 
 - [x] Compile the existing probe EA with the installed MetaEditor and run a short native Strategy Tester job using real ticks and a forward segment.
 - [x] Verify report capture, parsed metrics, journal capture, history assessment, and the expected completion status.
-- [ ] Review the full diff and staged file list to confirm no local binaries, probe EA, account data, or machine-specific paths are included.
-- [ ] Commit the deliverables and push the requested repository's `main` branch.
+- [x] Review the full diff and staged file list to confirm no local binaries, probe EA, account data, or machine-specific paths are included.
+- [x] Commit the deliverables and push the requested repository's `main` branch.
