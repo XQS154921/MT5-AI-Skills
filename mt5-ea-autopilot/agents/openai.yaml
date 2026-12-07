@@ -1,0 +1,6 @@
+interface:
+  display_name: "MT5 EA Autopilot"
+  short_description: "Compile, test, and analyze MQL5 Expert Advisors"
+  default_prompt: "Use $mt5-ea-autopilot to compile, backtest, analyze, and improve this MT5 Expert Advisor."
+policy:
+  allow_implicit_invocation: true
